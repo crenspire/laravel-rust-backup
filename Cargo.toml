@@ -1,0 +1,30 @@
+[package]
+name = "crenspire-backup"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "MIT"
+repository = "https://github.com/crenspire/laravel-rust-backup"
+description = "Back up a Laravel Rust application's databases and files to storage disks, in the spirit of spatie/laravel-backup."
+keywords = ["laravel", "backup", "pg_dump", "mysqldump", "storage"]
+categories = ["web-programming", "database"]
+readme = "README.md"
+include = ["src/**", "Cargo.toml", "README.md", "LICENSE"]
+
+[lib]
+name = "crenspire_backup"
+
+[dependencies]
+laravel-rust = { version = "0.3", default-features = false, features = ["database"] }
+aes-gcm = "0.11"
+base64 = "0.23"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+getrandom = "0.4"
+thiserror = "2"
+tokio = { version = "1", default-features = false, features = ["fs", "io-util"] }
+url = "2"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+
+[dev-dependencies]
+laravel-rust = { version = "0.3", default-features = false, features = ["database-sqlite"] }
+tempfile = "3"
