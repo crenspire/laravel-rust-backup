@@ -1,6 +1,6 @@
 [package]
 name = "crenspire-backup"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
 license = "MIT"
@@ -21,7 +21,7 @@ features = ["laravel-rust/database-sqlite"]
 name = "crenspire_backup"
 
 [dependencies]
-laravel-rust = { version = "0.3", default-features = false, features = ["database"] }
+laravel-rust = { version = "0.4", default-features = false, features = ["database"] }
 aes-gcm = "0.11"
 base64 = "0.23"
 futures-util = { version = "0.3", default-features = false, features = ["std"] }
@@ -32,5 +32,5 @@ url = "2"
 zip = { version = "2", default-features = false, features = ["deflate"] }
 
 [dev-dependencies]
-laravel-rust = { version = "0.3", default-features = false, features = ["database-sqlite"] }
+laravel-rust = { version = "0.4", default-features = false, features = ["database-sqlite"] }
 tempfile = "3"

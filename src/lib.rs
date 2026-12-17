@@ -18,7 +18,7 @@
 //! or schedule them with `BACKUP_SCHEDULE_RUN`, `BACKUP_SCHEDULE_CLEAN`, and
 //! `BACKUP_SCHEDULE_MONITOR`. Code reaches the same work through the [`Backup`] service.
 //!
-//! This crate targets Laravel Rust 0.3, which is in beta, and may break with framework releases.
+//! This crate targets Laravel Rust 0.4, which is in beta, and may break with framework releases.
 #![deny(missing_docs)]
 
 mod archive;

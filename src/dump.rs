@@ -120,7 +120,7 @@ fn writer_url(name: &str, connection: &ConnectionConfig) -> Result<String, Backu
     url
 }
 
-/// The password for the connection. Laravel Rust 0.3 connections have no password provider, so
+/// The password for the connection. Laravel Rust 0.4 connections have no password provider, so
 /// this is the password from the connection's URL or options; it's kept as a function so a
 /// provider can be asked here once the framework has one.
 #[allow(clippy::unused_async)]
